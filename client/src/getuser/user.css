@@ -1,0 +1,19 @@
+.userTable{
+    width: 60%;
+    margin: 50px auto;
+    background-color: aliceblue;
+    padding: 50px;
+}
+
+.userTable table{
+    width: 100%;
+    margin-top: 30px;
+}
+
+.userForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+
